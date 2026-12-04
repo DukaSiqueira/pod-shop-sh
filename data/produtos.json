@@ -5,7 +5,7 @@
     "categoria": "Life Pod",
     "puffs": 14000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/life-pod/life-pod-cherry.png",
     "variacoes": [
       { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod/life-pod-cherry.png" },
@@ -18,7 +18,7 @@
     "categoria": "Elf Bar",
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/elfbar/elfbar-te30k-winter-mint.png",
     "variacoes": [
       { "nome": "Winter Mint", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-te30k-winter-mint.png" },
@@ -33,7 +33,7 @@
     "categoria": "Black Sheep",
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-menthol.png",
     "variacoes": [
       { "nome": "Menthol & Watermelon Green Apple", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-menthol.png" },
@@ -47,7 +47,7 @@
     "categoria": "Ignite",
     "puffs": 15500,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-v155-menthol.png",
     "variacoes": [
       { "nome": "Menthol", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v155-menthol.png" },
@@ -61,7 +61,7 @@
     "categoria": "Elf Bar",
     "puffs": 15000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/elfbar/elfbar-bc15k-watermelon-ice.png",
     "variacoes": [
       { "nome": "Watermelon Ice", "precoDe": 110.00, "preco": 95.00, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-bc15k-watermelon-ice.png" },
@@ -74,7 +74,7 @@
     "categoria": "Ignite",
     "puffs": 50000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite_v500_cool_menthol.jpg",
     "variacoes": [
       { "nome": "Cool Menthol", "precoDe": 170.00, "preco": 159.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite_v500_cool_menthol.jpg" },
@@ -87,7 +87,7 @@
     "categoria": "Ignite",
     "puffs": 8000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-v80-strawberry-kiwi.jpg",
     "variacoes": [
       { "nome": "Strawberry Kiwi", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v80-strawberry-kiwi.jpg" },
@@ -100,7 +100,7 @@
     "categoria": "Ignite",
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-v300-grape-menthol.png",
     "variacoes": [
       { "nome": "Menthol", "precoDe": 150.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v300-grape-menthol.png" },
@@ -115,7 +115,7 @@
     "categoria": "Ignite",
     "puffs": 40000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg",
     "variacoes": [
       { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg" },
@@ -129,7 +129,7 @@
     "categoria": "Ignite",
     "puffs": 20000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-frozen-menthol.jpg",
     "variacoes": [
       { "nome": "Menthol", "precoDe": 130.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-frozen-menthol.jpg" }
@@ -141,7 +141,7 @@
     "categoria": "Black Sheep",
     "puffs": 55000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/black-sheep/the-black-sheep-cyber-tank-pro-55k-cool-mint.jpg",
     "variacoes": [
       { "nome": "Cool Mint", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-cyber-tank-pro-55k-cool-mint.jpg" }
@@ -153,7 +153,7 @@
     "categoria": "Ignite",
     "puffs": 25000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg",
     "variacoes": [
       { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg" },
@@ -166,7 +166,7 @@
     "categoria": "Ignite",
     "puffs": 40000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/ignite/ignite-boost-mix-icy-mint-menthol.jpg",
     "variacoes": [
       { "nome": "Icy Mint & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-mix-icy-mint-menthol.jpg" },
@@ -180,7 +180,7 @@
     "categoria": "Black Sheep",
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
-    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "descricao": "",
     "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg",
     "variacoes": [
       { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg" },

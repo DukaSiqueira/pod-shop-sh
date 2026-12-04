@@ -6,6 +6,7 @@
 
   var loja = { nome: 'Pod Shop SH', cidade: 'Santa Helena-PR', instagram: '', promocao: '' };
   var produtos = [];
+  var marcas = [];
   var filtro = { busca: '', categoria: '' };
 
   var elGrade = document.getElementById('grade');
@@ -60,6 +61,7 @@
         nome: String(p.nome || 'Produto sem nome'),
         categoria: p.categoria ? String(p.categoria) : '',
         puffs: textoPuffs(p.puffs),
+        puffsNumero: typeof p.puffs === 'number' && isFinite(p.puffs) ? p.puffs : 0,
         rotuloVariacoes: p.rotuloVariacoes ? String(p.rotuloVariacoes) : '',
         descricao: p.descricao ? String(p.descricao) : '',
         foto: p.foto ? String(p.foto) : '',
@@ -77,6 +79,36 @@
       return valor.toLocaleString('pt-BR') + ' puffs';
     }
     return typeof valor === 'string' ? valor.trim() : '';
+  }
+
+  // Marcas com mais produtos vêm primeiro; empate fica na ordem do arquivo.
+  function ordenarMarcas(lista) {
+    var nomes = [];
+    var total = {};
+    lista.forEach(function (p) {
+      if (!p.categoria) return;
+      if (nomes.indexOf(p.categoria) === -1) nomes.push(p.categoria);
+      total[p.categoria] = (total[p.categoria] || 0) + 1;
+    });
+    return nomes
+      .map(function (nome, i) { return { nome: nome, i: i }; })
+      .sort(function (a, b) { return total[b.nome] - total[a.nome] || a.i - b.i; })
+      .map(function (m) { return m.nome; });
+  }
+
+  // Ordem da vitrine: o que tem estoque primeiro, depois por marca e, dentro da marca, por puffs.
+  function ordenarProdutos(lista) {
+    function esgotado(p) { return p.variacoes.every(function (v) { return v.estoque <= 0; }) ? 1 : 0; }
+    function posMarca(p) { var i = marcas.indexOf(p.categoria); return i === -1 ? marcas.length : i; }
+    return lista
+      .map(function (p, i) { return { p: p, i: i }; })
+      .sort(function (a, b) {
+        return esgotado(a.p) - esgotado(b.p) ||
+          posMarca(a.p) - posMarca(b.p) ||
+          a.p.puffsNumero - b.p.puffsNumero ||
+          a.i - b.i;
+      })
+      .map(function (x) { return x.p; });
   }
 
   function textoEstoque(n) {
@@ -119,7 +151,8 @@
 
   function chamarNoInstagram(produto, variacao) {
     var texto = 'Olá! Tenho interesse em: ' + produto.nome + ', ' + variacao.nome + (variacao.preco === null ? '' : ' (' + moeda.format(variacao.preco) + ')');
-    var destino = instagramConfigurado() ? 'https://ig.me/m/' + encodeURIComponent(loja.instagram) : '';
+    // Abre o perfil, e não o link direto de conversa (ig.me), que só funciona para contas profissionais.
+    var destino = instagramConfigurado() ? 'https://www.instagram.com/' + encodeURIComponent(loja.instagram) + '/' : '';
     // A cópia começa antes de abrir a aba: depois que a página perde o foco, o navegador recusa copiar.
     var copia = copiar(texto);
     if (destino) window.open(destino, '_blank', 'noopener');
@@ -127,9 +160,9 @@
       if (!destino) {
         mostrarToast('Instagram da loja ainda não configurado em data/loja.json.');
       } else if (ok) {
-        mostrarToast('Pedido copiado. É só colar na conversa do Instagram.');
+        mostrarToast('Pedido copiado. No perfil, toque em "Mensagem" e cole.');
       } else {
-        mostrarToast('Diga na conversa: ' + texto);
+        mostrarToast('No perfil, toque em "Mensagem" e diga: ' + texto);
       }
     });
   }
@@ -229,10 +262,7 @@
   }
 
   function desenharCategorias() {
-    var nomes = [];
-    produtos.forEach(function (p) {
-      if (p.categoria && nomes.indexOf(p.categoria) === -1) nomes.push(p.categoria);
-    });
+    var nomes = marcas;
     elCategorias.textContent = '';
     if (nomes.length < 2) return;
     [''].concat(nomes).forEach(function (nome) {
@@ -308,7 +338,9 @@
         instagram: String(l.instagram || '').trim().replace(/^@/, ''),
         promocao: String(l.promocao || '').trim()
       };
-      produtos = normalizar(dados[1]);
+      var lista = normalizar(dados[1]);
+      marcas = ordenarMarcas(lista);
+      produtos = ordenarProdutos(lista);
       aplicarLoja();
       desenharCategorias();
       desenharGrade();

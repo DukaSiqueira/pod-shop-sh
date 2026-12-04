@@ -60,6 +60,12 @@ Depois abra http://localhost:8000. Abrir o `index.html` com dois cliques não fu
 
 Para atualizar depois, edite `data/produtos.json` direto no site do GitHub (ícone do lápis), salve, e o catálogo atualiza em cerca de um minuto.
 
+## Ordem dos produtos
+
+O site ordena sozinho, não importa a ordem no arquivo: primeiro o que tem estoque, depois por marca (a marca com mais produtos vem antes) e, dentro da marca, do menor para o maior número de puffs. Produto com todos os sabores esgotados vai para o fim.
+
 ## Como funciona o botão do Instagram
 
-O Instagram não deixa um link abrir a conversa com mensagem pronta. Por isso o botão copia o texto do pedido (produto, modelo e preço) e abre a conversa com a loja; o cliente só cola e envia.
+O botão copia o texto do pedido (produto, sabor e preço) e abre o perfil da loja no Instagram. O cliente toca em "Mensagem" no perfil, cola e envia. Como o perfil é privado, a mensagem de quem não segue a loja chega em "Solicitações de mensagem".
+
+O link que abre a conversa direto (`ig.me/m/usuario`) não é usado porque só funciona para contas profissionais.
