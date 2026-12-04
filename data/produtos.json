@@ -8,8 +8,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "assets/produtos/life-pod-cherry.png",
     "variacoes": [
-      { "nome": "Cherry Hulls", "precoDe": 120.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-cherry.png" },
-      { "nome": "Mint", "precoDe": 120.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-mint.png" }
+      { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-cherry.png" },
+      { "nome": "Mint", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-mint.png" }
     ]
   },
   {
@@ -21,10 +21,10 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Winter Mint", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
-      { "nome": "Green Apple Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
-      { "nome": "Pineapple Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" },
-      { "nome": "Bubbaloo Grape", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-bubbaloo-grape.png" }
+      { "nome": "Winter Mint", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
+      { "nome": "Green Apple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
+      { "nome": "Pineapple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" },
+      { "nome": "Bubbaloo Grape", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-bubbaloo-grape.png" }
     ]
   },
   {
@@ -36,9 +36,9 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol & Watermelon Green Apple", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-menthol.png" },
-      { "nome": "Strawberry Banana & Pineapple Coconut", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-banana.png" },
-      { "nome": "Grape Ice & Grape Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-grape.png" }
+      { "nome": "Menthol & Watermelon Green Apple", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-menthol.png" },
+      { "nome": "Strawberry Banana & Pineapple Coconut", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-banana.png" },
+      { "nome": "Grape Ice & Grape Ice", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-grape.png" }
     ]
   },
   {
@@ -50,9 +50,9 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
-      { "nome": "Icy Mint", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
-      { "nome": "Pineapple Ice", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" }
+      { "nome": "Menthol", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
+      { "nome": "Icy Mint", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
+      { "nome": "Pineapple Ice", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" }
     ]
   },
   {
@@ -64,8 +64,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Watermelon Ice", "preco": null, "estoque": 1 },
-      { "nome": "Icy Mint", "preco": null, "estoque": 1 }
+      { "nome": "Watermelon Ice", "precoDe": 110.00, "preco": 95.00, "estoque": 1 },
+      { "nome": "Icy Mint", "precoDe": 110.00, "preco": 95.00, "estoque": 1 }
     ]
   },
   {
@@ -77,8 +77,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Cool Menthol", "preco": null, "estoque": 1 },
-      { "nome": "Pineapple Ice", "preco": null, "estoque": 1 }
+      { "nome": "Cool Menthol", "precoDe": 170.00, "preco": 159.90, "estoque": 1 },
+      { "nome": "Pineapple Ice", "precoDe": 170.00, "preco": 159.90, "estoque": 1 }
     ]
   },
   {
@@ -90,8 +90,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Strawberry Kiwi", "preco": null, "estoque": 1 },
-      { "nome": "Green Apple", "preco": null, "estoque": 1 }
+      { "nome": "Strawberry Kiwi", "precoDe": 110.00, "preco": 99.90, "estoque": 1 },
+      { "nome": "Green Apple", "precoDe": 110.00, "preco": 99.90, "estoque": 1 }
     ]
   },
   {
@@ -103,10 +103,10 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol", "preco": null, "estoque": 1 },
-      { "nome": "Sweet and Sour Pomegranate", "preco": null, "estoque": 1 },
-      { "nome": "Icy Mint", "preco": null, "estoque": 1 },
-      { "nome": "Grape Ice", "preco": null, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
+      { "nome": "Sweet and Sour Pomegranate", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
+      { "nome": "Icy Mint", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
+      { "nome": "Grape Ice", "precoDe": 150.00, "preco": 139.90, "estoque": 1 }
     ]
   },
   {
@@ -118,9 +118,9 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Strawberry Kiwi", "preco": null, "estoque": 1 },
-      { "nome": "Grape", "preco": null, "estoque": 1 },
-      { "nome": "Menthol", "preco": null, "estoque": 1 }
+      { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 1 },
+      { "nome": "Grape", "precoDe": 160.00, "preco": 139.90, "estoque": 1 },
+      { "nome": "Menthol", "precoDe": 160.00, "preco": 139.90, "estoque": 1 }
     ]
   },
   {
@@ -132,7 +132,7 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol", "preco": null, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 130.00, "preco": 119.90, "estoque": 1 }
     ]
   },
   {
@@ -144,7 +144,7 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Cool Mint", "preco": null, "estoque": 1 }
+      { "nome": "Cool Mint", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
     ]
   },
   {
@@ -156,8 +156,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol", "preco": null, "estoque": 1 },
-      { "nome": "Icy Mint", "preco": null, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 1 },
+      { "nome": "Icy Mint", "precoDe": 135.00, "preco": 125.00, "estoque": 1 }
     ]
   },
   {
@@ -169,9 +169,9 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Icy Mint & Menthol", "preco": null, "estoque": 1 },
-      { "nome": "Strawberry Grape Ice & Kiwi Watermelon Ice", "preco": null, "estoque": 1 },
-      { "nome": "Blueberry & Strawberry", "preco": null, "estoque": 1 }
+      { "nome": "Icy Mint & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
+      { "nome": "Strawberry Grape Ice & Kiwi Watermelon Ice", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
+      { "nome": "Blueberry & Strawberry", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
     ]
   },
   {
@@ -183,8 +183,8 @@
     "descricao": "Pod descartável, compacto e fácil de levar.",
     "foto": "",
     "variacoes": [
-      { "nome": "Menthol & Strawberry Watermelon", "preco": null, "estoque": 1 },
-      { "nome": "Aloe Grape & Menthol", "preco": null, "estoque": 1 }
+      { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
+      { "nome": "Aloe Grape & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
     ]
   }
 ]
