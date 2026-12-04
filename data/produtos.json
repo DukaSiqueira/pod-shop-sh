@@ -1,0 +1,190 @@
+[
+  {
+    "id": "life-pod-14k",
+    "nome": "Life Pod",
+    "categoria": "Life Pod",
+    "puffs": 14000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "assets/produtos/life-pod-cherry.png",
+    "variacoes": [
+      { "nome": "Cherry Hulls", "precoDe": 120.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-cherry.png" },
+      { "nome": "Mint", "precoDe": 120.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-mint.png" }
+    ]
+  },
+  {
+    "id": "elfbar-te30K",
+    "nome": "Elf Bar TE 30K",
+    "categoria": "Elf Bar",
+    "puffs": 30000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Winter Mint", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
+      { "nome": "Green Apple Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
+      { "nome": "Pineapple Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" },
+      { "nome": "Bubbaloo Grape", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-bubbaloo-grape.png" }
+    ]
+  },
+  {
+    "id": "black-sheep-30k-dual-tank",
+    "nome": "Black Sheep 30K Dual Tank",
+    "categoria": "Black Sheep",
+    "puffs": 30000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol & Watermelon Green Apple", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-menthol.png" },
+      { "nome": "Strawberry Banana & Pineapple Coconut", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-banana.png" },
+      { "nome": "Grape Ice & Grape Ice", "precoDe": 145.90, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-grape.png" }
+    ]
+  },
+  {
+    "id": "ignite-v155",
+    "nome": "Ignite V155",
+    "categoria": "Ignite",
+    "puffs": 15500,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
+      { "nome": "Icy Mint", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
+      { "nome": "Pineapple Ice", "precoDe": 129.90, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" }
+    ]
+  },
+  {
+    "id": "elfbar-bc15k",
+    "nome": "Elf Bar BC 15K",
+    "categoria": "Elf Bar",
+    "puffs": 15000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Watermelon Ice", "preco": null, "estoque": 1 },
+      { "nome": "Icy Mint", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-v500",
+    "nome": "Ignite V500",
+    "categoria": "Ignite",
+    "puffs": 50000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Cool Menthol", "preco": null, "estoque": 1 },
+      { "nome": "Pineapple Ice", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-v80",
+    "nome": "Ignite V80",
+    "categoria": "Ignite",
+    "puffs": 8000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Strawberry Kiwi", "preco": null, "estoque": 1 },
+      { "nome": "Green Apple", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-v300",
+    "nome": "Ignite V300",
+    "categoria": "Ignite",
+    "puffs": 30000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol", "preco": null, "estoque": 1 },
+      { "nome": "Sweet and Sour Pomegranate", "preco": null, "estoque": 1 },
+      { "nome": "Icy Mint", "preco": null, "estoque": 1 },
+      { "nome": "Grape Ice", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-boost-series",
+    "nome": "Ignite Boost Series",
+    "categoria": "Ignite",
+    "puffs": 40000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Strawberry Kiwi", "preco": null, "estoque": 1 },
+      { "nome": "Grape", "preco": null, "estoque": 1 },
+      { "nome": "Menthol", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-frozen",
+    "nome": "Ignite Frozen",
+    "categoria": "Ignite",
+    "puffs": 20000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "black-sheep-cyber-tank",
+    "nome": "Black Sheep Cyber Tank",
+    "categoria": "Black Sheep",
+    "puffs": 55000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Cool Mint", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-v250",
+    "nome": "Ignite V250",
+    "categoria": "Ignite",
+    "puffs": 25000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol", "preco": null, "estoque": 1 },
+      { "nome": "Icy Mint", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "ignite-boost-series-mix",
+    "nome": "Ignite Boost Series Mix",
+    "categoria": "Ignite",
+    "puffs": 40000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Icy Mint & Menthol", "preco": null, "estoque": 1 },
+      { "nome": "Strawberry Grape Ice & Kiwi Watermelon Ice", "preco": null, "estoque": 1 },
+      { "nome": "Blueberry & Strawberry", "preco": null, "estoque": 1 }
+    ]
+  },
+  {
+    "id": "black-sheep-duo-mix",
+    "nome": "Black Sheep Duo Mix",
+    "categoria": "Black Sheep",
+    "puffs": 30000,
+    "rotuloVariacoes": "Sabores",
+    "descricao": "Pod descartável, compacto e fácil de levar.",
+    "foto": "",
+    "variacoes": [
+      { "nome": "Menthol & Strawberry Watermelon", "preco": null, "estoque": 1 },
+      { "nome": "Aloe Grape & Menthol", "preco": null, "estoque": 1 }
+    ]
+  }
+]

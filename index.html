@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pod Shop SH | Catálogo</title>
+  <meta name="description" content="Catálogo da Pod Shop SH, Santa Helena-PR. Veja modelos, preços e estoque e chame no Instagram.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topo">
+    <img class="topo__logo" src="assets/logo.png" alt="Logo Pod Shop" width="96" height="96">
+    <div class="topo__texto">
+      <h1 class="topo__nome" id="loja-nome">Pod Shop SH</h1>
+      <p class="rotulo" id="loja-cidade">Santa Helena-PR</p>
+    </div>
+    <a class="topo__insta" id="link-insta" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </header>
+
+  <p class="promo" id="promo" hidden></p>
+
+  <div class="aviso-config" id="aviso-config" hidden></div>
+
+  <main>
+    <section class="filtros" aria-label="Filtros">
+      <label class="visually-hidden" for="busca">Buscar produto</label>
+      <input class="busca" id="busca" type="search" placeholder="Buscar produto" autocomplete="off">
+      <div class="categorias" id="categorias" role="group" aria-label="Categorias"></div>
+    </section>
+
+    <p class="estado" id="estado" role="status">Carregando catálogo…</p>
+    <section class="grade" id="grade" aria-label="Produtos"></section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rotulo" id="rodape-texto">Pod Shop SH · Santa Helena-PR</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+:root {
+  --preto: #0b0b0c;
+  --preto-2: #151516;
+  --linha: #2e2e30;
+  --claro: #f3f1ea;
+  --claro-fraco: #a9a79f;
+  --titulo: "Anton", "Oswald", Impact, sans-serif;
+  --texto: "Oswald", "Arial Narrow", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--preto);
+  color: var(--claro);
+  font-family: var(--texto);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.rotulo {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--claro-fraco);
+}
+
+:focus-visible {
+  outline: 2px solid var(--claro);
+  outline-offset: 3px;
+}
+
+/* Topo */
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 16px;
+}
+.topo__logo {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  flex: none;
+}
+.topo__texto { flex: 1; min-width: 0; }
+.topo__nome {
+  margin: 0;
+  font-family: var(--titulo);
+  font-weight: 400;
+  font-size: 1.9rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.topo__insta {
+  flex: none;
+  padding: 9px 14px;
+  border: 2px solid var(--claro);
+  border-radius: 999px;
+  color: var(--claro);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.topo__insta:hover { background: var(--claro); color: var(--preto); }
+
+/* Faixa de promoção: mesma faixa clara da logo, de ponta a ponta */
+.promo {
+  margin: 0 0 12px;
+  padding: 10px 16px;
+  background: var(--claro);
+  color: var(--preto);
+  font-family: var(--titulo);
+  font-size: 1.25rem;
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.aviso-config {
+  max-width: 1068px;
+  margin: 0 16px 8px;
+  padding: 10px 14px;
+  border: 1px dashed var(--claro-fraco);
+  color: var(--claro);
+  font-size: 0.9rem;
+}
+@media (min-width: 1100px) { .aviso-config { margin-left: auto; margin-right: auto; } }
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* Filtros */
+.filtros {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 12px 0;
+  background: var(--preto);
+  border-bottom: 1px solid var(--linha);
+}
+.busca {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--preto-2);
+  border: 1px solid var(--linha);
+  border-radius: 6px;
+  color: var(--claro);
+  font: inherit;
+}
+.busca::placeholder { color: var(--claro-fraco); }
+.categorias {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.categorias::-webkit-scrollbar { display: none; }
+.categorias:empty { display: none; }
+
+.chip {
+  flex: none;
+  padding: 7px 14px;
+  background: transparent;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  color: var(--claro);
+  font: inherit;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.chip[aria-pressed="true"] {
+  background: var(--claro);
+  border-color: var(--claro);
+  color: var(--preto);
+  font-weight: 600;
+}
+
+.estado {
+  margin: 32px 0;
+  text-align: center;
+  color: var(--claro-fraco);
+}
+.estado--erro { color: var(--claro); }
+
+/* Grade */
+.grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+@media (min-width: 620px) { .grade { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 940px) { .grade { grid-template-columns: repeat(3, 1fr); } }
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  background: var(--preto-2);
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.cartao__foto {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #1c1c1e;
+  display: grid;
+  place-items: center;
+}
+.cartao__foto img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Mesmo fundo da logo, para o quadrado da imagem não aparecer. */
+.cartao__foto--vazia { background: var(--preto); border-bottom: 1px solid var(--linha); }
+.cartao__foto--vazia img {
+  width: 46%; height: auto;
+  object-fit: contain;
+  opacity: 0.22;
+}
+.cartao__corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  padding: 16px;
+}
+.cartao__nome {
+  margin: 4px 0 0;
+  font-family: var(--titulo);
+  font-weight: 400;
+  font-size: 1.55rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  overflow-wrap: anywhere;
+}
+.cartao__puffs {
+  margin: -6px 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.cartao__desc {
+  /* No máximo duas linhas, para o cartão não crescer com textos longos. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  margin: 0;
+  color: var(--claro-fraco);
+  font-size: 0.95rem;
+}
+.cartao__apartir {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--claro-fraco);
+}
+
+.variacoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.variacoes legend {
+  padding: 0;
+  margin-bottom: 8px;
+}
+.variacao {
+  padding: 8px 12px;
+  min-height: 40px;
+  background: transparent;
+  border: 1px solid var(--claro-fraco);
+  border-radius: 6px;
+  color: var(--claro);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.variacao--esgotada {
+  border-style: dashed;
+  border-color: var(--linha);
+  color: var(--claro-fraco);
+  text-decoration: line-through;
+}
+.variacao[aria-pressed="true"] {
+  background: var(--claro);
+  border-color: var(--claro);
+  border-style: solid;
+  color: var(--preto);
+  font-weight: 600;
+}
+
+/* Faixa de preço: repete a faixa clara da logo */
+.faixa {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding: 10px 14px;
+  background: var(--claro);
+  color: var(--preto);
+  border: 1px solid var(--claro);
+  border-radius: 4px;
+}
+.faixa__precos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.faixa__de {
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1;
+  opacity: 0.75;
+}
+.faixa__por {
+  font-family: var(--texto);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.faixa__preco--consulte {
+  font-family: var(--texto) !important;
+  font-size: 1rem !important;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.6 !important;
+}
+.faixa__preco {
+  font-family: var(--titulo);
+  font-size: 1.6rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.faixa__estoque {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: right;
+}
+.faixa--esgotada {
+  background: transparent;
+  color: var(--claro-fraco);
+  border: 1px dashed var(--linha);
+}
+
+.botao-insta {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  background: transparent;
+  border: 2px solid var(--claro);
+  border-radius: 6px;
+  color: var(--claro);
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.botao-insta:hover:not(:disabled) { background: var(--claro); color: var(--preto); }
+.botao-insta:disabled {
+  border-color: var(--linha);
+  color: var(--claro-fraco);
+  cursor: not-allowed;
+}
+
+/* Rodapé e aviso */
+.rodape {
+  padding: 28px 16px 40px;
+  border-top: 1px solid var(--linha);
+  text-align: center;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 12px 18px;
+  background: var(--claro);
+  color: var(--preto);
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  z-index: 20;
+}
+
+@media (max-width: 420px) {
+  .topo__logo { width: 56px; height: 56px; }
+  .topo__nome { font-size: 1.5rem; }
+  .topo__insta { padding: 8px 10px; letter-spacing: 0.08em; }
+}
