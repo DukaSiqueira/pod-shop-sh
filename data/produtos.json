@@ -6,10 +6,10 @@
     "puffs": 14000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "assets/produtos/life-pod-cherry.png",
+    "foto": "assets/produtos/life-pod/life-pod-cherry.png",
     "variacoes": [
-      { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-cherry.png" },
-      { "nome": "Mint", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod-mint.png" }
+      { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod/life-pod-cherry.png" },
+      { "nome": "Mint", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod/life-pod-mint.png" }
     ]
   },
   {
@@ -19,12 +19,12 @@
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/elfbar/elfbar-te30k-winter-mint.png",
     "variacoes": [
-      { "nome": "Winter Mint", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
-      { "nome": "Green Apple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
-      { "nome": "Pineapple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" },
-      { "nome": "Bubbaloo Grape", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-bubbaloo-grape.png" }
+      { "nome": "Winter Mint", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-te30k-winter-mint.png" },
+      { "nome": "Green Apple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-te30k-green-apple-ice.png" },
+      { "nome": "Pineapple Ice", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-te30k-pineapple-ice.png" },
+      { "nome": "Bubbaloo Grape", "precoDe": 145.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-te30k-bubbaloo-grape.png" }
     ]
   },
   {
@@ -34,11 +34,11 @@
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-menthol.png",
     "variacoes": [
-      { "nome": "Menthol & Watermelon Green Apple", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-menthol.png" },
-      { "nome": "Strawberry Banana & Pineapple Coconut", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-banana.png" },
-      { "nome": "Grape Ice & Grape Ice", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep-30k-dual-tank-grape.png" }
+      { "nome": "Menthol & Watermelon Green Apple", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-menthol.png" },
+      { "nome": "Strawberry Banana & Pineapple Coconut", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-banana.png" },
+      { "nome": "Grape Ice & Grape Ice", "precoDe": 150.00, "preco": 129.90, "estoque": 1, "foto": "assets/produtos/black-sheep/black-sheep-30k-dual-tank-grape.png" }
     ]
   },
   {
@@ -48,11 +48,11 @@
     "puffs": 15500,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-v155-menthol.png",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-winter-mint.png" },
-      { "nome": "Icy Mint", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-green-apple-ice.png" },
-      { "nome": "Pineapple Ice", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/elfbar-te30k-pineapple-ice.png" }
+      { "nome": "Menthol", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v155-menthol.png" },
+      { "nome": "Icy Mint", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v155-icy-mint.png" },
+      { "nome": "Pineapple Ice", "precoDe": 130.00, "preco": 109.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v155-pineapple-ice.png" }
     ]
   },
   {
@@ -62,10 +62,10 @@
     "puffs": 15000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/elfbar/elfbar-bc15k-watermelon-ice.png",
     "variacoes": [
-      { "nome": "Watermelon Ice", "precoDe": 110.00, "preco": 95.00, "estoque": 1 },
-      { "nome": "Icy Mint", "precoDe": 110.00, "preco": 95.00, "estoque": 1 }
+      { "nome": "Watermelon Ice", "precoDe": 110.00, "preco": 95.00, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-bc15k-watermelon-ice.png" },
+      { "nome": "Icy Mint", "precoDe": 110.00, "preco": 95.00, "estoque": 1, "foto": "assets/produtos/elfbar/elfbar-bc15k-icy-mint.png" }
     ]
   },
   {
@@ -75,10 +75,10 @@
     "puffs": 50000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite_v500_cool_menthol.jpg",
     "variacoes": [
-      { "nome": "Cool Menthol", "precoDe": 170.00, "preco": 159.90, "estoque": 1 },
-      { "nome": "Pineapple Ice", "precoDe": 170.00, "preco": 159.90, "estoque": 1 }
+      { "nome": "Cool Menthol", "precoDe": 170.00, "preco": 159.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite_v500_cool_menthol.jpg" },
+      { "nome": "Pineapple Ice", "precoDe": 170.00, "preco": 159.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite_v500_pineapple_ice.jpg" }
     ]
   },
   {
@@ -88,10 +88,10 @@
     "puffs": 8000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-v80-strawberry-kiwi.jpg",
     "variacoes": [
-      { "nome": "Strawberry Kiwi", "precoDe": 110.00, "preco": 99.90, "estoque": 1 },
-      { "nome": "Green Apple", "precoDe": 110.00, "preco": 99.90, "estoque": 1 }
+      { "nome": "Strawberry Kiwi", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v80-strawberry-kiwi.jpg" },
+      { "nome": "Green Apple", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v80-green-apple.jpg" }
     ]
   },
   {
@@ -101,12 +101,12 @@
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-v300-grape-menthol.png",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
-      { "nome": "Sweet and Sour Pomegranate", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
-      { "nome": "Icy Mint", "precoDe": 150.00, "preco": 139.90, "estoque": 1 },
-      { "nome": "Grape Ice", "precoDe": 150.00, "preco": 139.90, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 150.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v300-grape-menthol.png" },
+      { "nome": "Sweet and Sour Pomegranate", "precoDe": 150.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v300-grape-sweet-sour-pomegranate.png" },
+      { "nome": "Icy Mint", "precoDe": 150.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v300-icy-mint.png" },
+      { "nome": "Grape Ice", "precoDe": 150.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v300-grape-ice.png" }
     ]
   },
   {
@@ -116,11 +116,11 @@
     "puffs": 40000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg",
     "variacoes": [
-      { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 1 },
-      { "nome": "Grape", "precoDe": 160.00, "preco": 139.90, "estoque": 1 },
-      { "nome": "Menthol", "precoDe": 160.00, "preco": 139.90, "estoque": 1 }
+      { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg" },
+      { "nome": "Grape", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-grape.jpg" },
+      { "nome": "Menthol", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-menthol.jpg" }
     ]
   },
   {
@@ -130,9 +130,9 @@
     "puffs": 20000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-frozen-menthol.jpg",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 130.00, "preco": 119.90, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 130.00, "preco": 119.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-frozen-menthol.jpg" }
     ]
   },
   {
@@ -142,9 +142,9 @@
     "puffs": 55000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/black-sheep/the-black-sheep-cyber-tank-pro-55k-cool-mint.jpg",
     "variacoes": [
-      { "nome": "Cool Mint", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
+      { "nome": "Cool Mint", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-cyber-tank-pro-55k-cool-mint.jpg" }
     ]
   },
   {
@@ -154,10 +154,10 @@
     "puffs": 25000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 1 },
-      { "nome": "Icy Mint", "precoDe": 135.00, "preco": 125.00, "estoque": 1 }
+      { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg" },
+      { "nome": "Icy Mint", "precoDe": 135.00, "preco": 125.00, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v250-icy-mint.jpg" }
     ]
   },
   {
@@ -167,11 +167,11 @@
     "puffs": 40000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/ignite/ignite-boost-mix-icy-mint-menthol.jpg",
     "variacoes": [
-      { "nome": "Icy Mint & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
-      { "nome": "Strawberry Grape Ice & Kiwi Watermelon Ice", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
-      { "nome": "Blueberry & Strawberry", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
+      { "nome": "Icy Mint & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-mix-icy-mint-menthol.jpg" },
+      { "nome": "Strawberry Grape Ice & Kiwi Watermelon Ice", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-mix-strawberry-grape-ice-kiwi-watermelon-ice.jpg" },
+      { "nome": "Blueberry & Strawberry", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-mix-blueberry-strawberry.jpg" }
     ]
   },
   {
@@ -181,10 +181,10 @@
     "puffs": 30000,
     "rotuloVariacoes": "Sabores",
     "descricao": "Pod descartável, compacto e fácil de levar.",
-    "foto": "",
+    "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg",
     "variacoes": [
-      { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 1 },
-      { "nome": "Aloe Grape & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1 }
+      { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg" },
+      { "nome": "Aloe Grape & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-aloe-grape-menthol.jpg" }
     ]
   }
 ]
