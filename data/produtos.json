@@ -8,8 +8,8 @@
     "descricao": "",
     "foto": "assets/produtos/life-pod/life-pod-cherry.png",
     "variacoes": [
-      { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod/life-pod-cherry.png" },
-      { "nome": "Mint", "precoDe": 110.00, "preco": 99.90, "estoque": 1, "foto": "assets/produtos/life-pod/life-pod-mint.png" }
+      { "nome": "Cherry Hulls", "precoDe": 110.00, "preco": 99.90, "estoque": 0, "foto": "assets/produtos/life-pod/life-pod-cherry.png" },
+      { "nome": "Mint", "precoDe": 110.00, "preco": 99.90, "estoque": 0, "foto": "assets/produtos/life-pod/life-pod-mint.png" }
     ]
   },
   {
