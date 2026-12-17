@@ -156,7 +156,7 @@
     "descricao": "",
     "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg",
     "variacoes": [
-      { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg" },
+      { "nome": "Menthol", "precoDe": 135.00, "preco": 125.00, "estoque": 0, "foto": "assets/produtos/ignite/ignite-v250-menthol.jpg" },
       { "nome": "Icy Mint", "precoDe": 135.00, "preco": 125.00, "estoque": 1, "foto": "assets/produtos/ignite/ignite-v250-icy-mint.jpg" }
     ]
   },
