@@ -118,7 +118,7 @@
     "descricao": "",
     "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg",
     "variacoes": [
-      { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg" },
+      { "nome": "Strawberry Kiwi", "precoDe": 160.00, "preco": 139.90, "estoque": 0, "foto": "assets/produtos/ignite/ignite-boost-ice-strawberry-kiwi.jpg" },
       { "nome": "Grape", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-grape.jpg" },
       { "nome": "Menthol", "precoDe": 160.00, "preco": 139.90, "estoque": 1, "foto": "assets/produtos/ignite/ignite-boost-ice-menthol.jpg" }
     ]
@@ -183,7 +183,7 @@
     "descricao": "",
     "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg",
     "variacoes": [
-      { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg" },
+      { "nome": "Menthol & Strawberry Watermelon", "precoDe": 160.00, "preco": 149.90, "estoque": 0, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-menthol-strawberry-watermelon.jpg" },
       { "nome": "Aloe Grape & Menthol", "precoDe": 160.00, "preco": 149.90, "estoque": 1, "foto": "assets/produtos/black-sheep/the-black-sheep-duomix-30k-aloe-grape-menthol.jpg" }
     ]
   }

@@ -55,6 +55,9 @@
           estoque: Math.max(0, Math.floor(Number(v.estoque) || 0)),
           foto: v.foto ? String(v.foto) : ''
         };
+      }).filter(function (v) {
+        // Sabor sem estoque não aparece; produto sem nenhum sabor em estoque some da vitrine.
+        return v.estoque > 0;
       });
       return {
         id: String(p.id || 'produto-' + i),
@@ -68,7 +71,7 @@
         variacoes: variacoes
       };
     }).filter(function (p) {
-      if (!p.variacoes.length) console.warn('Produto ignorado (sem variações válidas):', p.nome);
+      if (!p.variacoes.length) console.info('Produto fora da vitrine (nenhum sabor em estoque):', p.nome);
       return p.variacoes.length > 0;
     });
   }

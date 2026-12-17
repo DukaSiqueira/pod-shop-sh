@@ -29,7 +29,7 @@ Cada produto é um bloco entre `{ }`. As variações (modelos) ficam dentro de `
 - **Categoria:** é a marca. Os botões de filtro no topo ("Todos" e uma marca por botão) são montados a partir desse campo, então escreva a marca sempre igual.
 - **Descrição:** o cartão mostra no máximo duas linhas; o resto é cortado.
 - **De / Por:** `precoDe` é o preço antigo e `preco` é o preço que vale. Com os dois, o cartão mostra "De R$ 150,00" riscado e "Por R$ 120,00". Sem `precoDe`, mostra só o preço.
-- **Estoque:** `0` mostra "Esgotado" e desliga o botão daquela variação.
+- **Estoque:** quando vender, baixe o número. Com `0`, o sabor some do catálogo; se todos os sabores de um produto estiverem em `0`, o produto inteiro some. Para voltar a aparecer, é só colocar o estoque de novo.
 - **Foto da variação:** opcional. Sem ela, aparece a foto do produto.
 - **Vírgulas:** entre um bloco e outro vai vírgula; depois do último, não. Se o site mostrar "erro de formatação", quase sempre é uma vírgula ou aspas.
 - **`id`:** um apelido único por produto, sem espaços.
